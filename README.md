@@ -1,75 +1,22 @@
-![dunebanner](images/dunebanner.png)
-
 # Pedro Parada
 
-**Software Engineering | Data Engineering | Backend Development**
+Desarrollo servicios backend y pipelines de datos con Python y SQL. También toco guitarra. Mi proyecto de escucha musical reúne esas dos cosas.
 
-Construyo sistemas de software que automatizan procesos, integran servicios y transforman datos en información útil.
+## Listening Data
 
-## Sobre mí
+**¿Cómo cambian mis hábitos de escucha con los años?** Convertí mi historial de Spotify en un modelo que se puede explorar desde el navegador. Un pipeline en Python transforma los registros JSON en tablas Parquet. DuckDB ejecuta las consultas que alimentan los gráficos.
 
-Soy desarrollador de software con experiencia en automatización de procesos productivos, desarrollo backend, integración de APIs y transformación de datos.
+[**Explorar la demo**](https://gal0iss.github.io/SpotifyDataAnalytics/) · [Ver el código y las pruebas](https://github.com/gal0iss/SpotifyDataAnalytics)
 
-Durante mi experiencia en **JPMorgan Chase**, participé en la modernización de procesos internos, migraciones de ETL desde Pentaho a Python y desarrollo de aplicaciones para flujos regulatorios y financieros. Mi trabajo abarcó desde la transformación de datos hasta la construcción de servicios e interfaces para usuarios de negocio.
+[![Vista de la aplicación Listening Data](images/listening-data.png)](https://gal0iss.github.io/SpotifyDataAnalytics/)
 
-En paralelo, desarrollo proyectos personales que me permiten profundizar en arquitectura de software, ingeniería de datos, modelado analítico y visualización.
+## Otros proyectos
 
-Me interesa construir soluciones mantenibles, modulares y confiables, entendiendo tanto los datos como los sistemas que los procesan.
+- [Data Book](https://github.com/gal0iss/data-book) · Recomendador en Python que relaciona dos bibliotecas y explica sus sugerencias en un grafo interactivo.
+- [Academia de Kick Boxing KBE](https://gal0iss.github.io/kick-boxing-espinoza/) · Sitio web para la academia. [Código fuente](https://github.com/gal0iss/kick-boxing-espinoza)
 
-## Experiencia técnica
+## Experiencia y contacto
 
-**Software Engineering & Backend**
-- Desarrollo de servicios y APIs REST.
-- Automatización de procesos y sistemas internos.
-- Integración con servicios y fuentes de datos.
-- Validaciones, manejo de errores y modularización.
-- Desarrollo de aplicaciones con Python y TypeScript.
+En JPMorgan Chase participé en la migración de procesos ETL de Pentaho a Python y en el desarrollo de aplicaciones para flujos financieros y regulatorios. Me interesan oportunidades en backend e ingeniería de datos.
 
-**Data Engineering**
-- Desarrollo y migración de pipelines ETL.
-- Limpieza, normalización y transformación de datos.
-- Modelado dimensional y diseño de tablas de hechos.
-- Procesamiento y almacenamiento en formato Parquet.
-- Validación de datos y mejora de procesos productivos.
-
-**Analytics & Visualization**
-- Análisis exploratorio y temporal de datos.
-- Construcción de dashboards en Power BI.
-- Integración entre pipelines, APIs y capas de visualización.
-
-## Stack tecnológico
-
-**Lenguajes:** Python · SQL · Java · JavaScript · TypeScript
-
-**Backend & APIs:** FastAPI · REST APIs · Gradio
-
-**Data:** Pandas · NumPy · Parquet · Pentaho · Alteryx
-
-**Frontend:** React · HTML · CSS
-
-**Infraestructura & herramientas:** Git · Docker · Kubernetes · Cloud Foundry
-
-## Proyecto destacado
-
-### Listening Data — Personal Data Warehouse & Analytics
-
-Proyecto end-to-end que transforma un historial personal de reproducciones musicales en una plataforma de análisis.
-
-- Pipeline ETL desarrollado en Python y Pandas.
-- Modelo dimensional en esquema estrella.
-- Almacenamiento analítico en Parquet.
-- Enriquecimiento geográfico de los datos.
-- Dashboard interactivo en Power BI.
-- Exploración de consultas SQL directamente en el navegador.
-
-El proyecto combina ingeniería de datos, modelado, análisis temporal y visualización en una solución reproducible y orientada al análisis de comportamiento.
-
-**Código fuente:** https://github.com/gal0iss/SpotifyDataAnalytics
-
-**Portafolio:** https://gal0iss.github.io/portafolio/
-
-## Contacto
-
-Abierto a oportunidades en Software Engineering, Backend Development y Data Engineering.
-
-Interesado en desarrollar sistemas confiables, automatizar procesos y construir soluciones que conecten datos, servicios y aplicaciones.
+[Portafolio](https://gal0iss.github.io/portafolio/) · [LinkedIn](https://www.linkedin.com/in/pedro-parada)
