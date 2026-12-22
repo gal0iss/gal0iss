@@ -1,21 +1,18 @@
-# Pedro Parada
+![Backend e ingeniería de datos · gal0iss](images/portada.png)
 
-Desarrollo servicios backend y pipelines de datos con Python y SQL. 
+[Portafolio](https://gal0iss.github.io/portafolio/) · [Proyectos en GitHub](https://github.com/gal0iss?tab=repositories)
+
 ## Listening Data
 
-**¿Cómo cambian mis hábitos de escucha con los años?** Convertí mi historial de Spotify en un modelo que se puede explorar desde el navegador. Un pipeline en Python transforma los registros JSON en tablas Parquet. DuckDB ejecuta las consultas que alimentan los gráficos.
+¿Cuándo se escucha más música y cómo cambia ese patrón de un año a otro? Listening Data convierte registros de Spotify en tablas Parquet con Python. La demo consulta esas tablas con DuckDB en el navegador y permite explorar los resultados por año y dispositivo.
 
-[**Explorar la demo**](https://gal0iss.github.io/SpotifyDataAnalytics/) · [Ver el código y las pruebas](https://github.com/gal0iss/SpotifyDataAnalytics)
+[**Explorar la demo ↗**](https://gal0iss.github.io/SpotifyDataAnalytics/) · [Código y pruebas](https://github.com/gal0iss/SpotifyDataAnalytics)
 
-[![Vista de la aplicación Listening Data](images/listening-data.png)](https://gal0iss.github.io/SpotifyDataAnalytics/)
+[![Vista del pipeline de Listening Data, desde la ingesta de eventos hasta el análisis](images/pipeline.png)](https://gal0iss.github.io/SpotifyDataAnalytics/)
 
-## Otros proyectos
+## Más proyectos
 
-- [Data Book](https://github.com/gal0iss/data-book) · Recomendador en Python que relaciona dos bibliotecas y explica sus sugerencias en un grafo interactivo.
-- [Academia de Kick Boxing KBE](https://gal0iss.github.io/kick-boxing-espinoza/) · Sitio web para la academia. [Código fuente](https://github.com/gal0iss/kick-boxing-espinoza)
-
-## Experiencia y contacto
-
-En JPMorgan Chase participé en la migración de procesos ETL de Pentaho a Python y en el desarrollo de aplicaciones para flujos financieros y regulatorios. Me interesan oportunidades en backend e ingeniería de datos.
-
-[Portafolio](https://gal0iss.github.io/portafolio/) · [LinkedIn](https://www.linkedin.com/in/pedro-parada)
+| Proyecto | Qué puedes explorar |
+| --- | --- |
+| **[Data Book](https://github.com/gal0iss/data-book)** | Un grafo que conecta dos bibliotecas y explica por qué recomienda cada libro. |
+| **[Academia KBE](https://gal0iss.github.io/kick-boxing-espinoza/)** | El sitio publicado de una academia de kick boxing y su [implementación web](https://github.com/gal0iss/kick-boxing-espinoza). |
