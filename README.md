@@ -1,7 +1,6 @@
 # Pedro Parada
 
-Desarrollo servicios backend y pipelines de datos con Python y SQL. También toco guitarra. Mi proyecto de escucha musical reúne esas dos cosas.
-
+Desarrollo servicios backend y pipelines de datos con Python y SQL. 
 ## Listening Data
 
 **¿Cómo cambian mis hábitos de escucha con los años?** Convertí mi historial de Spotify en un modelo que se puede explorar desde el navegador. Un pipeline en Python transforma los registros JSON en tablas Parquet. DuckDB ejecuta las consultas que alimentan los gráficos.
